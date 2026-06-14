@@ -1,0 +1,19 @@
+#contact {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+#contact h2 {
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+#contact p {
+  margin: 10px 0;
+  font-size: 18px;
+}

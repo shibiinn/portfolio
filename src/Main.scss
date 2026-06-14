@@ -1,0 +1,30 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: black;
+  color: white;
+  padding: 20px;
+  background: #1A1A40;
+}
+
+.box {
+  display: flex;
+  gap: 20px;
+}
+
+.box a {
+  color: white;
+  text-decoration: none;
+}
+
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.hero-image {
+  width: 400px;
+  height: auto;
+}
